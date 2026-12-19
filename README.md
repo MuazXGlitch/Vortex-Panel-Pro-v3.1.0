@@ -1,22 +1,52 @@
-# VortexPanel
+# Vortex Panel Pro v3.1.0
 
-**A lightweight Windows system monitoring utility by Vortex Labs.**
+**A modern Windows system monitoring application built with Python, C++ and C.**
 
-VortexPanel brings essential system information, monitoring tools, and customizable controls into one compact interface.
+Vortex Panel Pro brings essential system monitoring, hardware information, customizable controls and notifications into one compact desktop application.
 
-### Features
+## Screenshots
+
+### Main Window
+![VortexPanel Main Window](screenshots/main_window.png)
+
+### Main Window — Close-up
+![VortexPanel Close-up](screenshots/close_look.png)
+
+### Main Window — Hidden
+![VortexPanel Hidden State](screenshots/closed.png)
+
+### Preferences
+![VortexPanel Preferences](screenshots/preferences.png)
+
+### About VortexPanel
+![VortexPanel About Page](screenshots/about.png)
+
+## Features
+
 - CPU, RAM, SSD and network monitoring
 - CPU temperature and power monitoring
-- Customizable alerts and voice notifications
+- Customizable system alerts
+- Voice notifications
 - Audio device integration
 - Custom interface and controls
 - Keyboard shortcuts and input bindings
 
-### Download
-Get the latest Windows executable from the [Releases](../../releases) page.
+## Download
 
-### Requirements
+**[Download the latest release](../../releases/latest)**
+
+Available for Windows 10 and Windows 11.
+
+## Requirements
+
 - Windows 10 or later
+- Administrator privileges for hardware monitoring components
+
+## Developer
+
+**MuazXGlitch — Vortex Labs**
+
+*I don't just use apps. I build them.*
 - Administrator privileges for hardware monitoring components
 
 ### Developer
